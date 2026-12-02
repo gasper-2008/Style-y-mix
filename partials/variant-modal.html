@@ -1,0 +1,55 @@
+<div class="modal fade" id="productVariantModal" tabindex="-1" aria-labelledby="productVariantModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content border-0">
+            <div class="modal-header border-0 pb-0">
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body p-4">
+                <div class="row g-4 align-items-center">
+                    <div class="col-12 col-md-6 text-center">
+                        <div class="modal-img-wrapper position-relative overflow-hidden rounded">
+                            <img id="modal-product-img" src="" class="img-fluid w-100 object-fit-cover" alt="Producto">
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6">
+                        <span id="modal-product-brand" class="brand-subtitle d-block mb-1"></span>
+                        <h2 id="modal-product-title" class="h3 fw-bold mb-2"></h2>
+
+                        <div class="d-flex align-items-center gap-2 mb-3">
+                            <span id="modal-product-price" class="fs-4 fw-bold text-accent"></span>
+                            <span id="modal-product-old-price" class="text-muted text-decoration-line-through small"></span>
+                        </div>
+
+                        <p id="modal-product-desc" class="text-muted small mb-4"></p>
+
+                        <div id="modal-shades-container" class="mb-3 d-none">
+                            <label class="filter-label mb-2 d-block">
+                                SELECCIONA UN TONO: <span id="selected-shade-name" class="fw-bold text-dark"></span>
+                            </label>
+                            <div id="modal-shades-list" class="d-flex flex-wrap gap-2"></div>
+                        </div>
+
+                        <div id="modal-sizes-container" class="mb-4 d-none">
+                            <label class="filter-label mb-2 d-block">SELECCIONA UN MODELO:</label>
+                            <div id="modal-sizes-list" class="d-flex flex-wrap gap-2"></div>
+                        </div>
+
+                        <div class="mb-4">
+                            <label class="filter-label mb-2 d-block">CANTIDAD:</label>
+                            <div class="input-group" style="width: 130px;">
+                                <button class="btn btn-outline-secondary" type="button" id="modal-qty-minus">-</button>
+                                <input type="number" class="form-control text-center" id="modal-qty-input" value="1" min="1">
+                                <button class="btn btn-outline-secondary" type="button" id="modal-qty-plus">+</button>
+                            </div>
+                        </div>
+
+                        <button id="modal-btn-add-cart" type="button" class="btn btn-dark w-100 py-2 text-uppercase fw-bold">
+                            <i class="fa-solid fa-cart-shopping me-2"></i>AGREGAR AL CARRITO
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

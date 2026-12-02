@@ -1,0 +1,10 @@
+/* src/css/variables.css */
+:root {
+    --color--base: #ebe3fa;
+    --color--primary: #262e47;
+    --color--secondary: #a7bbf1;
+    --color--hover: #6156bd;
+    --text-main: #262e47;
+    --text-muted: #5b637a;
+    --text-light: #ffffff;
+}

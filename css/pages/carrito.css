@@ -1,0 +1,16 @@
+/* src/css/pages/carrito.css */
+.cart-page {
+    background-color: var(--color--base);
+    min-height: 75vh;
+}
+
+.cart-page-card {
+    background-color: #ffffff;
+    border-radius: 6px;
+    border: 1px solid rgba(97, 86, 189, 0.12);
+}
+
+#shipping-methods-container label:has(input:checked) {
+    border-color: var(--color--hover) !important;
+    background-color: rgba(235, 227, 250, 0.45) !important;
+}

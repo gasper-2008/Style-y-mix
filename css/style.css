@@ -1,0 +1,11 @@
+/* src/css/style.css */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400..700;1,400..700&display=swap');
+
+@import "./variables.css";
+@import "./base.css";
+@import "./layout.css";
+@import "./components/product-card.css";
+@import "./components/variant-modal.css";
+@import "./pages/home.css";
+@import "./pages/productos.css";
+@import "./pages/carrito.css";

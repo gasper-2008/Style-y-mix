@@ -1,0 +1,199 @@
+<section class="cart-page py-5">
+    <div class="container py-lg-3">
+        <div class="text-center mb-5">
+            <span class="page-subtitle">RESUMEN DE COMPRA</span>
+            <h1 class="page-title">Mi Carrito de Pedidos</h1>
+        </div>
+
+        <div id="cart-page-empty" class="text-center py-5 d-none">
+            <i class="bi bi-cart-x display-1 text-muted"></i>
+            <h2 class="h4 mt-4 fw-bold">Tu carrito está vacío</h2>
+            <p class="text-muted mb-4">Parece que aún no has añadido ningún producto a tu lista.</p>
+            <a href="#productos" class="btn btn-dark text-uppercase px-4 py-2 fw-bold" id="btn-go-to-catalog">
+                EXPLORAR CATÁLOGO
+            </a>
+        </div>
+
+        <div class="row g-4" id="cart-page-content">
+            <main class="col-12 col-lg-8">
+                <div class="d-flex justify-content-between align-items-center mb-4 pb-2 border-bottom">
+                    <span class="fw-bold text-uppercase" id="cart-page-count">PRODUCTOS EN EL CARRITO (0)</span>
+                    <button id="btn-page-clear-cart" type="button"
+                        class="btn btn-link btn-sm text-danger text-decoration-none">
+                        <i class="bi bi-trash me-1"></i>Vaciar Carrito
+                    </button>
+                </div>
+
+                <div id="cart-page-items" class="d-flex flex-column gap-3"></div>
+            </main>
+
+            <aside class="col-12 col-lg-4">
+                <div class="filter-sidebar p-4 rounded-1 bg-light border">
+                    <h2 class="filter-heading mb-4 h5 fw-bold text-uppercase border-bottom pb-2">Resumen del Pedido</h2>
+
+                    <div class="mb-4">
+                        <label class="filter-label mb-2 d-block fw-bold text-uppercase"
+                            style="font-size: 0.85rem;">MÉTODO DE ENTREGA</label>
+                        <div class="d-flex flex-column gap-2" id="shipping-methods-container">
+                            <label
+                                class="border rounded p-2 d-flex align-items-center justify-content-between bg-white cursor-pointer shadow-sm">
+                                <div class="d-flex align-items-center gap-2">
+                                    <input type="radio" name="shipping_method" value="gratuitas" data-cost="0" checked>
+                                    <div>
+                                        <strong class="d-block text-dark" style="font-size: 0.85rem;">Lima Centro
+                                            (Gratis)</strong>
+                                        <span class="text-muted d-block" style="font-size: 0.72rem;">Alameda 28, Rambla
+                                            de la Brasil, Estación España.</span>
+                                    </div>
+                                </div>
+                                <span class="fw-bold text-success" style="font-size: 0.8rem;">S/ 0.00</span>
+                            </label>
+
+                            <label
+                                class="border rounded p-2 d-flex align-items-center justify-content-between bg-white cursor-pointer shadow-sm">
+                                <div class="d-flex align-items-center gap-2">
+                                    <input type="radio" name="shipping_method" value="estaciones" data-cost="3.50">
+                                    <div>
+                                        <strong class="d-block text-dark"
+                                            style="font-size: 0.85rem;">Estaciones</strong>
+                                        <span class="text-muted d-block" style="font-size: 0.72rem;">Del
+                                            Metropolitano</span>
+                                    </div>
+                                </div>
+                                <span class="fw-bold text-dark" style="font-size: 0.8rem;">+ S/ 3.50</span>
+                            </label>
+
+                            <label
+                                class="border rounded p-2 d-flex align-items-center justify-content-between bg-white cursor-pointer shadow-sm">
+                                <div class="d-flex align-items-center gap-2">
+                                    <input type="radio" name="shipping_method" value="olva" data-cost="3">
+                                    <div>
+                                        <strong class="d-block text-dark" style="font-size: 0.85rem;">Agencias de
+                                            envios</strong>
+                                        <span class="text-muted d-block" style="font-size: 0.72rem;">Nacional /
+                                            Provincias previa cotización + (Embalaje)</span>
+                                    </div>
+                                </div>
+                                <span class="fw-bold text-dark" style="font-size: 0.8rem;">+ S/ 3.00</span>
+                            </label>
+
+                            <label
+                                class="border rounded p-2 d-flex align-items-center justify-content-between bg-white cursor-pointer shadow-sm">
+                                <div class="d-flex align-items-center gap-2">
+                                    <input type="radio" name="shipping_method" value="motorizado" data-cost="0">
+                                    <div>
+                                        <strong class="d-block text-dark" style="font-size: 0.85rem;">Motorizado A
+                                            Domicilio</strong>
+                                        <span class="text-muted d-block" style="font-size: 0.72rem;">Directo previa
+                                            cotización</span>
+                                    </div>
+                                </div>
+                                <span class="fw-bold text-muted" style="font-size: 0.75rem;">Por cotizar</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="mb-4">
+                        <label for="coupon-code" class="filter-label mb-2 d-block">CÓDIGO DE DESCUENTO</label>
+                        <div class="input-group">
+                            <input type="text" id="coupon-code" class="form-control text-uppercase"
+                                placeholder="Ej. BEAUTY10">
+                            <button class="btn btn-dark" type="button" id="btn-apply-coupon">APLICAR</button>
+                        </div>
+                        <small id="coupon-feedback" class="d-block mt-1 small"></small>
+                    </div>
+
+                    <div class="mb-4 p-3 rounded border bg-white" id="link-cart-box">
+                        <label class="filter-label mb-2 d-block fw-bold text-uppercase" style="font-size: 0.85rem;">
+                            REGISTRAR / VINCULAR TU CARRITO
+                        </label>
+                        <p class="text-muted small mb-2">
+                            Ingresa tu correo y tu contraseña (DNI) para guardar este carrito a tu cuenta y evitar llenar tus datos.
+                        </p>
+                        <div id="link-cart-form" class="d-flex flex-column gap-2">
+                            <input type="email" id="link-cart-email" class="form-control form-control-sm"
+                                placeholder="Tu correo registrado">
+                            <input type="password" id="link-cart-password" class="form-control form-control-sm"
+                                placeholder="Tu contraseña (DNI)">
+                            <button type="button" id="btn-link-cart" class="btn btn-outline-dark btn-sm fw-bold text-uppercase">
+                                VINCULAR CARRITO
+                            </button>
+                        </div>
+                        <div id="link-cart-active" class="d-none small">
+                            <div class="text-success fw-semibold mb-1" id="link-cart-status"></div>
+                            <button type="button" id="btn-unlink-cart" class="btn btn-link btn-sm text-secondary p-0">
+                                Cambiar de cuenta / usar otro cliente
+                            </button>
+                        </div>
+                        <small id="link-cart-feedback" class="d-block mt-1 small d-none"></small>
+                    </div>
+
+                    <div class="mb-4">
+                        <label class="filter-label mb-2 d-block fw-bold text-uppercase" style="font-size: 0.85rem;">TUS
+                            DATOS DE CONTACTO</label>
+                        <div class="d-flex flex-column gap-2">
+                            <input type="text" id="checkout-name" class="form-control form-control-sm"
+                                placeholder="Tu nombre completo *" required>
+                            <input type="text" id="checkout-dni" class="form-control form-control-sm"
+                                placeholder="Tu DNI (8 dígitos) *" maxlength="8" inputmode="numeric"
+                                pattern="[0-9]{8}" required>
+                            <input type="email" id="checkout-email" class="form-control form-control-sm"
+                                placeholder="Tu correo electrónico *" required>
+                        </div>
+                        <small id="checkout-feedback" class="d-block mt-1 small text-danger d-none"></small>
+                    </div>
+
+                    <div class="mb-4" id="checkout-address-section">
+                        <label class="filter-label mb-2 d-block fw-bold text-uppercase" style="font-size: 0.85rem;">
+                            DIRECCIÓN DE ENTREGA (TABLA DIRECCIÓN)
+                        </label>
+                        <div class="d-flex flex-column gap-2">
+                            <input type="text" id="checkout-district" class="form-control form-control-sm"
+                                placeholder="Distrito (ej. Ancón, Miraflores, Lima)">
+                            <input type="text" id="checkout-address" class="form-control form-control-sm"
+                                placeholder="Dirección exacta (calle, av., mz., lote, nro.)">
+                            <input type="text" id="checkout-reference" class="form-control form-control-sm"
+                                placeholder="Referencia (opcional)">
+                        </div>
+                    </div>
+
+                    <hr class="filter-divider">
+
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                        <span class="text-muted">Subtotal:</span>
+                        <span id="cart-page-subtotal" class="fw-bold">S/ 0.00</span>
+                    </div>
+
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                        <span class="text-muted">Descuento:</span>
+                        <span id="cart-page-discount" class="text-success fw-bold">- S/ 0.00</span>
+                    </div>
+
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                        <span class="text-muted">Envío:</span>
+                        <span id="cart-page-shipping" class="fw-bold text-dark">S/ 0.00</span>
+                    </div>
+
+                    <hr class="filter-divider">
+
+                    <div class="d-flex justify-content-between align-items-center mb-4 fs-5">
+                        <span class="fw-bold">TOTAL:</span>
+                        <span id="cart-page-total" class="fw-bold text-accent">S/ 0.00</span>
+                    </div>
+
+                    <div class="d-grid gap-2">
+                        <button id="btn-page-checkout-wsp" type="button"
+                            class="btn btn-success fw-bold text-uppercase py-3 rounded-1">
+                            <i class="bi bi-whatsapp me-2"></i>CONFIRMAR POR WHATSAPP
+                        </button>
+                        <a href="#productos"
+                            class="btn btn-outline-dark text-uppercase py-2 rounded-1 fw-semibold text-center mt-1"
+                            id="btn-continue-shopping">
+                            Seguir Comprando
+                        </a>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </div>
+</section>

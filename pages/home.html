@@ -1,0 +1,290 @@
+<section class="hero-carousel-wrapper position-relative overflow-hidden">
+    <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="6000">
+        <div class="carousel-indicators custom-indicators">
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+
+        <div class="carousel-inner">
+            <div class="carousel-item active" style="background-image: linear-gradient(rgba(38, 46, 71, 0.75), rgba(38, 46, 71, 0.85)), url('https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?q=80&w=1920');">
+                <div class="container h-100">
+                    <div class="row h-100 align-items-center">
+                        <div class="col-lg-7 text-left text-light">
+                            <span class="hero-subtitle">NUEVA COLECCIÓN 2026</span>
+                            <h1 class="hero-title">El arte de <br><span class="hero-title-accent">lucir</span> <br>extraordinaria.</h1>
+                            <p class="hero-text">
+                                Cosméticos formulados con ingredientes de primera calidad. Porque cada mujer merece sentirse única, poderosa y auténtica.
+                            </p>
+                            <div class="hero-buttons">
+                                <button type="button" onclick="cargarPagina('pages/productos.html', 'js/pages/productos.js')" class="btn btn-hero-primary">
+                                    VER COLECCIÓN
+                                </button>
+                                <a href="#Nuestra-historia" class="btn btn-hero-outline">NUESTRA HISTORIA</a>
+                            </div>
+                        </div>
+                        <div class="col-lg-5 d-none d-lg-block">
+                            <div class="hero-stats">
+                                <div class="stat-item">
+                                    <h3>+2.400</h3>
+                                    <p>CLIENTAS SATISFECHAS</p>
+                                </div>
+                                <div class="stat-item">
+                                    <h3>100%</h3>
+                                    <p>CRUELTY FREE</p>
+                                </div>
+                                <div class="stat-item">
+                                    <h3>48h</h3>
+                                    <p>ENVÍO A TODO EL PAÍS</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="carousel-item" style="background-image: linear-gradient(rgba(38, 46, 71, 0.75), rgba(38, 46, 71, 0.85)), url('https://images.unsplash.com/photo-1512496015851-a90fb38ba796?q=80&w=1920');">
+                <div class="container h-100">
+                    <div class="row h-100 align-items-center">
+                        <div class="col-lg-7 text-left text-light">
+                            <span class="hero-subtitle">GLOW & STYLE</span>
+                            <h1 class="hero-title">Texturas que <br><span class="hero-title-accent">enamoran</span> <br>al tacto.</h1>
+                            <p class="hero-text">
+                                Descubre bases ultraligeras y labiales de alta pigmentación diseñados para durar todo el día.
+                            </p>
+                            <div class="hero-buttons">
+                                <button type="button" onclick="cargarPagina('pages/productos.html', 'js/pages/productos.js')" class="btn btn-hero-primary">
+                                    VER COLECCIÓN
+                                </button>
+                            </div>
+                        </div>
+                        <div class="col-lg-5 d-none d-lg-block">
+                            <div class="hero-stats">
+                                <div class="stat-item">
+                                    <h3>12+</h3>
+                                    <p>HORAS DE DURACIÓN</p>
+                                </div>
+                                <div class="stat-item">
+                                    <h3>VEGAN</h3>
+                                    <p>FÓRMULA BOTÁNICA</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="carousel-item" style="background-image: linear-gradient(rgba(38, 46, 71, 0.75), rgba(38, 46, 71, 0.85)), url('https://images.unsplash.com/photo-1596462502278-27bfdc403348?q=80&w=1920');">
+                <div class="container h-100">
+                    <div class="row h-100 align-items-center">
+                        <div class="col-lg-7 text-left text-light">
+                            <span class="hero-subtitle">STYLE & MIX SPECIAL</span>
+                            <h1 class="hero-title">Encuentra tu <br><span class="hero-title-accent">combinación</span> <br>perfecta.</h1>
+                            <p class="hero-text">
+                                Personaliza tus paletas de sombras y kits de labios según la paleta cromática de tu piel.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="marquee-bar">
+        <div class="marquee-track">
+            <span>◆ INGREDIENTES NATURALES</span>
+            <span>◆ NUEVA COLECCIÓN DISPONIBLE</span>
+            <span>◆ CRUELTY FREE</span>
+            <span>◆ STYLE & MIX COSMETICS</span>
+            <span>◆ INGREDIENTES NATURALES</span>
+            <span>◆ NUEVA COLECCIÓN DISPONIBLE</span>
+            <span>◆ CRUELTY FREE</span>
+            <span>◆ STYLE & MIX COSMETICS</span>
+        </div>
+    </div>
+</section>
+
+<section class="featured-products py-5">
+    <div class="container">
+        <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-center mb-5 gap-3">
+            <h2 class="section-title mb-0">Nuestros productos</h2>
+            <div class="product-filters d-flex flex-wrap gap-2">
+                <button type="button" class="btn-filter active" data-filter="todo">MAS VENDIDOS / NUEVOS</button>
+            </div>
+        </div>
+
+        <div class="row g-4" id="products-grid"></div>
+    </div>
+</section>
+
+<section class="about-section py-5" id="Nuestra-historia">
+    <div class="container py-lg-4">
+        <div class="row align-items-center g-5">
+            <div class="col-12 col-lg-6">
+                <div class="about-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?q=80&w=800" alt="Cosméticos Style & Mix" class="img-fluid rounded-1">
+                    <div class="badge-experience">
+                        <span class="exp-number">RUC 10</span>
+                        <span class="exp-text">N°: 707094252</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-lg-6">
+                <div class="about-content text-light">
+                    <span class="about-subtitle">SOBRE NOSOTROS</span>
+                    <h2 class="about-title my-3">
+                        Tu belleza,<br>
+                        <em>tu estilo, tu mix.</em>
+                    </h2>
+                    <p class="about-description">
+                        Somos un emprendimiento formalizado con RUC, ubicado en Lima, Perú. Creamos este espacio para encontrar esas cositas de belleza que hacen la diferencia 💕.
+                    </p>
+                    <p class="about-description">
+                        Ofrecemos maquillaje, cosméticos y productos de cuidado personal seleccionados para que puedas descubrir nuevas tendencias, experimentar con tu estilo y crear looks que te hagan sentir tú misma. ✨
+                    </p>
+
+                    <div class="about-features d-flex flex-wrap gap-4 pt-4 mt-2 w-100">
+                        <div class="feature-item text-center">
+                            <i class="bi bi-brush feature-icon"></i>
+                            <span class="feature-label">✦ COSMÉTICOS</span>
+                        </div>
+                        <div class="feature-item text-center">
+                            <i class="bi bi-heart-pulse feature-icon"></i>
+                            <span class="feature-label">♡ CALIDAD</span>
+                        </div>
+                        <div class="feature-item text-center">
+                            <i class="bi bi-lightbulb feature-icon"></i>
+                            <span class="feature-label">✧ TENDENCIAS</span>
+                        </div>
+                        <div class="feature-item text-center">
+                            <i class="bi bi-shield-check feature-icon"></i>
+                            <span class="feature-label">♢ CONFIANZA</span>
+                        </div>
+                        <div class="feature-item text-center">
+                            <i class="bi bi-person-arms-up feature-icon"></i>
+                            <span class="feature-label">△ ATENCIÓN <br> PERSONALIZADA</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="shipping-info-section py-5" id="metodos-de-entrega">
+    <div class="container py-lg-3">
+        <div class="text-center mb-5">
+            <span class="shipping-subtitle">MÉTODOS DE ENTREGA</span>
+            <h2 class="shipping-title mt-1">Envío del pedido</h2>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-12 col-md-6 col-lg-3">
+                <div class="shipping-card h-100">
+                    <div class="shipping-icon-wrapper">
+                        <i class="bi bi-geo-alt"></i>
+                    </div>
+                    <h3 class="shipping-card-title">Entregas Gratuitas</h3>
+                    <p class="shipping-card-badge">Lima Centro</p>
+                    <p class="shipping-card-text">
+                        Alameda 28, Rambla de la Brasil, Estación España.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-3">
+                <div class="shipping-card h-100">
+                    <div class="shipping-icon-wrapper">
+                        <i class="bi bi-scooter"></i>
+                    </div>
+                    <h3 class="shipping-card-title">Motorizado</h3>
+                    <p class="shipping-card-badge">A Domicilio</p>
+                    <p class="shipping-card-text">
+                        Servicio rápido y directo hasta tu ubicación previa cotización.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-3">
+                <div class="shipping-card h-100">
+                    <div class="shipping-icon-wrapper">
+                        <i class="bi bi-train-front"></i>
+                    </div>
+                    <h3 class="shipping-card-title">Estaciones</h3>
+                    <p class="shipping-card-price">+ S/ 3.50</p>
+                    <p class="shipping-card-text">
+                        Entregas en estaciones designadas de Metropolitano.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-3">
+                <div class="shipping-card h-100">
+                    <div class="shipping-icon-wrapper">
+                        <i class="bi bi-truck"></i>
+                    </div>
+                    <h3 class="shipping-card-title">Agencias de envios</h3>
+                    <p class="shipping-card-badge">Nivel Nacional / Provincias</p>
+                    <p class="shipping-card-text">
+                        Envíos mediante agencias de envío previa cotización (+ S/ 3 por embalaje).
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="modal fade" id="productVariantModal" tabindex="-1" aria-labelledby="productVariantModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content border-0">
+            <div class="modal-header border-0 pb-0">
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body p-4">
+                <div class="row g-4 align-items-center">
+                    <div class="col-12 col-md-6 text-center">
+                        <div class="modal-img-wrapper position-relative overflow-hidden rounded">
+                            <img id="modal-product-img" src="" class="img-fluid w-100 object-fit-cover" alt="Producto">
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6">
+                        <span id="modal-product-brand" class="brand-subtitle d-block mb-1"></span>
+                        <h2 id="modal-product-title" class="h3 fw-bold mb-2"></h2>
+
+                        <div class="d-flex align-items-center gap-2 mb-3">
+                            <span id="modal-product-price" class="fs-4 fw-bold text-accent"></span>
+                            <span id="modal-product-old-price" class="text-muted text-decoration-line-through small"></span>
+                        </div>
+
+                        <p id="modal-product-desc" class="text-muted small mb-4"></p>
+
+                        <div id="modal-shades-container" class="mb-3 d-none">
+                            <label class="filter-label mb-2 d-block">SELECCIONA UN TONO: <span id="selected-shade-name" class="fw-bold text-dark"></span></label>
+                            <div id="modal-shades-list" class="d-flex flex-wrap gap-2"></div>
+                        </div>
+
+                        <div id="modal-sizes-container" class="mb-4 d-none">
+                            <label class="filter-label mb-2 d-block">TAMAÑO:</label>
+                            <div id="modal-sizes-list" class="d-flex flex-wrap gap-2"></div>
+                        </div>
+
+                        <div class="mb-4">
+                            <label class="filter-label mb-2 d-block">CANTIDAD:</label>
+                            <div class="input-group" style="width: 130px;">
+                                <button class="btn btn-outline-secondary" type="button" id="modal-qty-minus">-</button>
+                                <input type="number" class="form-control text-center" id="modal-qty-input" value="1" min="1">
+                                <button class="btn btn-outline-secondary" type="button" id="modal-qty-plus">+</button>
+                            </div>
+                        </div>
+
+                        <button id="modal-btn-add-cart" type="button" class="btn btn-dark w-100 py-2 text-uppercase fw-bold">
+                            <i class="fa-solid fa-cart-shopping me-2"></i>AGREGAR AL CARRITO
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

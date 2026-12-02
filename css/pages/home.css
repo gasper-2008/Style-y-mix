@@ -1,0 +1,431 @@
+/* src/css/pages/home.css */
+.hero-carousel-wrapper {
+    position: relative;
+    width: 100%;
+    min-height: 85vh;
+    background-color: var(--color--primary);
+}
+
+.hero-carousel-wrapper .carousel,
+.hero-carousel-wrapper .carousel-inner {
+    height: 85vh;
+    min-height: 600px;
+}
+
+.hero-carousel-wrapper .carousel-item {
+    height: 100%;
+    min-height: 600px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero-carousel-wrapper .carousel-item .container,
+.hero-carousel-wrapper .carousel-item .row {
+    height: 100%;
+}
+
+.hero-subtitle {
+    font-size: 0.85rem;
+    letter-spacing: 3px;
+    color: var(--color--secondary);
+    font-weight: 600;
+    text-transform: uppercase;
+    display: block;
+    margin-bottom: 1rem;
+}
+
+.hero-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2.5rem, 5vw, 4.2rem);
+    line-height: 1.1;
+    margin-bottom: 1.5rem;
+    color: var(--text-light);
+}
+
+.hero-title-accent {
+    color: var(--color--secondary);
+    font-style: italic;
+}
+
+.hero-text {
+    font-size: 1rem;
+    max-width: 480px;
+    color: var(--color--base);
+    opacity: 0.9;
+    line-height: 1.7;
+    margin-bottom: 2rem;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 1.2rem;
+    flex-wrap: wrap;
+}
+
+.btn-hero-primary {
+    background-color: var(--color--hover);
+    color: var(--text-light);
+    padding: 0.85rem 2rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    border-radius: 0;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.btn-hero-primary:hover {
+    background-color: var(--color--secondary);
+    color: var(--color--primary);
+}
+
+.btn-hero-outline {
+    background: transparent;
+    border: 1px solid var(--color--base);
+    color: var(--color--base);
+    padding: 0.85rem 2rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    border-radius: 0;
+    transition: all 0.3s ease;
+}
+
+.btn-hero-outline:hover {
+    background-color: var(--color--base);
+    color: var(--color--primary);
+}
+
+.custom-indicators {
+    bottom: 3.5rem;
+    z-index: 15;
+}
+
+.custom-indicators [data-bs-target] {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: var(--color--base);
+    opacity: 0.4;
+    border: none;
+    margin: 0 6px;
+    transition: all 0.4s ease;
+}
+
+.custom-indicators .active {
+    opacity: 1;
+    background-color: var(--color--hover);
+    width: 28px;
+    border-radius: 10px;
+}
+
+.hero-stats {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    align-items: flex-end;
+    text-align: right;
+    border-left: 1px solid rgba(235, 227, 250, 0.15);
+    padding-left: 2rem;
+}
+
+.stat-item h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.8rem;
+    color: var(--color--base);
+    margin: 0;
+}
+
+.stat-item p {
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+    color: var(--color--secondary);
+    margin: 0;
+}
+
+.marquee-bar {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(38, 46, 71, 0.65);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 0.75rem 0;
+    overflow: hidden;
+    z-index: 10;
+    white-space: nowrap;
+}
+
+.marquee-track {
+    display: inline-block;
+    white-space: nowrap;
+    will-change: transform;
+    animation: marquee-scroll 25s linear infinite;
+}
+
+.marquee-track span {
+    display: inline-block;
+    color: var(--color--base);
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 2.5px;
+    padding: 0 2rem;
+}
+
+@keyframes marquee-scroll {
+    0% {
+        transform: translateX(0%);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+.marquee-bar:hover .marquee-track {
+    animation-play-state: paused;
+}
+
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: 2.4rem;
+    }
+    .hero-buttons {
+        flex-direction: column;
+    }
+    .btn-hero-primary,
+    .btn-hero-outline {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+.featured-products {
+    background-color: var(--color--base);
+    padding-top: 4rem;
+    padding-bottom: 5rem;
+}
+
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.8rem;
+    font-style: italic;
+    color: var(--color--primary);
+    font-weight: 500;
+}
+
+.btn-filter {
+    background: transparent;
+    border: 1px solid rgba(38, 46, 71, 0.15);
+    color: var(--color--primary);
+    padding: 0.5rem 1.2rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    transition: all 0.3s ease;
+    border-radius: 0;
+}
+
+.btn-filter:hover,
+.btn-filter.active {
+    background-color: var(--color--hover);
+    color: var(--text-light);
+    border-color: var(--color--hover);
+}
+
+.about-section {
+    background-color: #171215;
+    color: #f8f8f8;
+}
+
+.about-image-wrapper {
+    position: relative;
+    display: inline-block;
+    width: 100%;
+}
+
+.about-image-wrapper img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    display: block;
+}
+
+.badge-experience {
+    position: absolute;
+    bottom: -15px;
+    right: -15px;
+    background-color: #8b1e3f;
+    color: #ffffff;
+    padding: 1.5rem 1.8rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    z-index: 2;
+}
+
+.exp-number {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    font-weight: 600;
+    line-height: 1;
+}
+
+.exp-text {
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-top: 0.3rem;
+    opacity: 0.9;
+}
+
+.about-subtitle {
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #c5a880;
+    text-transform: uppercase;
+}
+
+.about-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.8rem;
+    font-weight: 400;
+    line-height: 1.2;
+    color: #ffffff;
+}
+
+.about-title em {
+    font-style: italic;
+    color: #c5a880;
+}
+
+.about-description {
+    font-size: 0.95rem;
+    color: #d1cbd4;
+    line-height: 1.7;
+    margin-bottom: 1rem;
+}
+
+.about-features {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.feature-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+}
+
+.feature-icon {
+    font-size: 1.4rem;
+    color: #c5a880;
+}
+
+.feature-label {
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: #c5a880;
+    text-transform: uppercase;
+}
+
+@media (max-width: 991px) {
+    .badge-experience {
+        bottom: 10px;
+        right: 10px;
+        padding: 1rem 1.2rem;
+    }
+
+    .about-title {
+        font-size: 2.2rem;
+    }
+}
+
+.shipping-info-section {
+    background-color: var(--color--base);
+    border-top: 1px solid rgba(38, 46, 71, 0.08);
+    border-bottom: 1px solid rgba(38, 46, 71, 0.08);
+}
+
+.shipping-subtitle {
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: var(--color--hover);
+    text-transform: uppercase;
+}
+
+.shipping-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    font-style: italic;
+    color: var(--color--primary);
+    font-weight: 500;
+}
+
+.shipping-card {
+    background-color: #ffffff;
+    border-radius: 6px;
+    padding: 2rem 1.5rem;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.02);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid rgba(97, 86, 189, 0.1);
+}
+
+.shipping-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(97, 86, 189, 0.12);
+}
+
+.shipping-icon-wrapper {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: var(--color--base);
+    color: var(--color--hover);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.6rem;
+    margin-bottom: 1.2rem;
+}
+
+.shipping-card-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.3rem;
+    color: var(--color--primary);
+    margin-bottom: 0.4rem;
+}
+
+.shipping-card-badge {
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--color--hover);
+    margin-bottom: 0.8rem;
+}
+
+.shipping-card-price {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #8b1e3f;
+    margin-bottom: 0.8rem;
+}
+
+.shipping-card-text {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    line-height: 1.5;
+    margin: 0;
+}

@@ -1,0 +1,155 @@
+/* src/css/pages/productos.css */
+.products-page {
+    background-color: var(--color--base);
+    min-height: 80vh;
+}
+
+.page-subtitle {
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: var(--color--hover);
+    text-transform: uppercase;
+}
+
+.page-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.8rem;
+    font-style: italic;
+    color: var(--color--primary);
+    font-weight: 500;
+}
+
+.filter-sidebar {
+    background-color: #ffffff;
+    border: 1px solid rgba(97, 86, 189, 0.1);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.02);
+}
+
+.filter-heading {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem;
+    color: var(--color--primary);
+}
+
+.filter-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: var(--color--hover);
+    display: block;
+}
+
+.filter-divider {
+    border-top: 1px solid rgba(38, 46, 71, 0.08);
+    margin: 1.2rem 0;
+}
+
+.search-box input {
+    font-size: 0.85rem;
+    padding-right: 2.5rem;
+    border-color: rgba(38, 46, 71, 0.15);
+    border-radius: 2px;
+}
+
+.search-box input:focus {
+    border-color: var(--color--hover);
+    box-shadow: 0 0 0 0.2rem rgba(97, 86, 189, 0.15);
+}
+
+.search-icon {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--text-muted);
+}
+
+.btn-category-filter {
+    background: transparent;
+    border: none;
+    text-align: left;
+    padding: 0.5rem 0.8rem;
+    font-size: 0.85rem;
+    color: var(--color--primary);
+    border-radius: 2px;
+    transition: all 0.2s ease;
+}
+
+.btn-category-filter:hover,
+.btn-category-filter.active {
+    background-color: var(--color--base);
+    color: var(--color--hover);
+    font-weight: 600;
+}
+
+.custom-range::-webkit-slider-thumb {
+    background: var(--color--hover);
+}
+
+.custom-range::-moz-range-thumb {
+    background: var(--color--hover);
+}
+
+.price-range-text {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
+
+.btn-reset {
+    background-color: transparent;
+    border: 1px dashed var(--color--hover);
+    color: var(--color--hover);
+    padding: 0.6rem;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+}
+
+.btn-reset:hover {
+    background-color: var(--color--hover);
+    color: #ffffff;
+}
+
+.results-count {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+.pagination .page-link {
+    color: var(--text-main);
+    background-color: #ffffff;
+    border: 1px solid var(--color--secondary);
+    padding: 0.5rem 0.9rem;
+    font-weight: 500;
+    transition: all 0.25s ease-in-out;
+    border-radius: 6px;
+    margin: 0 3px;
+}
+
+.pagination .page-link:hover {
+    color: var(--text-light);
+    background-color: var(--color--hover);
+    border-color: var(--color--hover);
+}
+
+.pagination .page-item.active .page-link {
+    color: var(--text-light);
+    background-color: var(--color--primary);
+    border-color: var(--color--primary);
+    font-weight: 700;
+    box-shadow: 0 2px 8px rgba(38, 46, 71, 0.25);
+}
+
+.pagination .page-item.disabled .page-link {
+    color: var(--text-muted);
+    background-color: var(--color--base);
+    border-color: rgba(167, 187, 241, 0.3);
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.pagination .page-link:focus {
+    box-shadow: 0 0 0 0.2rem rgba(97, 86, 189, 0.25);
+}

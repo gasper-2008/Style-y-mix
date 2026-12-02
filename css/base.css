@@ -1,0 +1,23 @@
+/* src/css/base.css */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--color--base);
+    color: var(--text-main);
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+}
+
+.text-accent {
+    color: var(--color--hover) !important;
+}
+
+.cursor-pointer {
+    cursor: pointer;
+}
+
+.fit-content {
+    width: fit-content !important;
+}
